@@ -9,8 +9,6 @@ jobs:
   java-test:
     uses: ./.github/workflows/java-tests.yml
 
-
-
   build-and-push:
     needs: java-test
     runs-on: ubuntu-latest
